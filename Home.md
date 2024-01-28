@@ -1,4 +1,4 @@
-Welcome to the Oxplorer wiki!
+Welcome to the Oxplorer wiki! Use the sidebar on the right to navigate through the pages. This page shows gives a basic guide for getting started.
 
 # Installation
 
