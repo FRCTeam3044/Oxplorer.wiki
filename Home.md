@@ -33,3 +33,15 @@ try {
   e.printStackTrace();
 }
 ```
+
+# Configuration
+Before you can use this on your robot, you will need to configure some things. For more info on this, check out the [Advanced Path Generation](https://github.com/FRCTeam3044/Oxplorer/wiki/Advanced-Path-Generation) page.
+
+These are the parameters you will almost definitely have to change, but you will likely have to tweak other values as well. Both the height and length are in meters. These values are used to calculate how far you need to stay away from obstacles, and using too high values could reuslt in some areas of the field becoming inaccessible.
+
+```java
+Pathfinder pathfinder = new PathfinderBuilder(Field.CRESCENDO_2024)
+    .setRobotLength(0.7)
+    .setRobotWidth(0.7)
+    .build();
+```
