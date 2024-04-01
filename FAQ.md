@@ -2,7 +2,7 @@
 A: Yes! It will require a lot of tuning and testing, but 100% yes.
 
 ### Q: Has this been used on a real robot before?
-A: Yes, but not in competition (yet). 
+A: Yes, we have used it successfully for autos in the 2024 competition season.
 
 ### Q: How does it work?
 It's a very complex system, but the high level sequence looks like this:
