@@ -19,7 +19,7 @@ Per path:
 - Paths (Optionally) converted to WPILib Trajectories for easy following & more optimiziations.
 
 ### Q: How fast is it?
-Oxplorer, in it's current state, has not been profiled on a robot. However, profiling done on the optimized-visibility-graph branch, which introduces several major optimizations provided path generation times of ~5ms on a rio 1. These changes will hopefully be merged soon, they just need some polish.
+Oxplorer is designed to be run fast enough to be run every loop. However, it is not quite there yet, and optimizations are on the way.  Check out the [performance page](https://github.com/FRCTeam3044/Oxplorer/wiki/Performance) for more info.
 
 ### Q: Is it stable?
 While there are no bugs I'm aware of right now, it has not been truly battle-tested, and I'm sure there are many bugs still lurking. If you find any bugs, please report them!
