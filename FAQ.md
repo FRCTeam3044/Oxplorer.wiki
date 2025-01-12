@@ -1,18 +1,18 @@
 ### Q: Can I use this for my team's robot?
-A: Yes! It will require a lot of tuning and testing, but 100% yes.
+A: Yes! It will require a lot of tuning and testing, but yes.
 
 ### Q: Has this been used on a real robot before?
 A: Yes, we have used it successfully for autos in the 2024 competition season.
 
 ### Q: How does it work?
-It's a very complex system, but the high level sequence looks like this:
+It's a complex system, but the high level sequence looks like this:
 
 Pre-processing:
 - Obstacle data stored in a json file
 - Obstacles are inflated so robots don't clip
 - Visiblity graph is calculated 
 
-Per path:
+Each path:
 - Start and target points are added to the visibility graph
 - A-star is used to find the shortest path
 - Bezier curves are used on the corners for smoothing
