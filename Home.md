@@ -1,3 +1,4 @@
+![Oxplorer](https://github.com/FRCTeam3044/Oxplorer/blob/main/assets/banner-light.png)
 Welcome to the Oxplorer wiki! Use the sidebar on the right to navigate through the pages. This page shows gives a basic guide for getting started.
 
 # Installation
